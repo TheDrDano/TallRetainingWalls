@@ -75,5 +75,7 @@ namespace TallRetainingWalls
         // No "TallRetainingWalls." prefix here: when the mod is missing, the game builds a placeholder from this ID and
         // rejects IDs with a period, which would make saves unloadable without the mod. Never change these IDs.
         public string ProtoId(WallShape shape) => $"TallRetainingWalls_{shape.Key}{Tiles}";
+        /// <summary>ID used by version 1.0.0.</summary>
+        public string OldProtoId(WallShape shape) => $"TallRetainingWalls.{shape.Key}{Tiles}";
     }
 }

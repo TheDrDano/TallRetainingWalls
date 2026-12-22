@@ -14,6 +14,7 @@ A mod for Captain of Industry that adds retaining walls holding 10, 15 and 20 un
 - `TallRetainingWallsMod.cs`: registers the walls and adds them to the vanilla research node.
 - `WallAssets.cs`: builds models and icons from the installed game's own walls at startup, so no game files are shipped.
 - `ShaftExtender.cs`: lengthens the wall mesh without stretching its texture. Has no Unity dependency.
+- `OldSaveSupport.cs`: converts wall IDs from 1.0.0 saves while they load.
 
 ## Removing the mod
 

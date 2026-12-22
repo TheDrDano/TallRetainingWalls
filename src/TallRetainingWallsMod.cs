@@ -13,7 +13,7 @@ using Mafi.Unity;
 
 namespace TallRetainingWalls
 {
-    public sealed class TallRetainingWallsMod : DataOnlyMod
+    public sealed class TallRetainingWallsMod : DataOnlyMod, IMod
     {
         public TallRetainingWallsMod(ModManifest manifest) : base(manifest) { }
 
@@ -37,6 +37,12 @@ namespace TallRetainingWalls
                     previous = wall;
                 }
             }
+        }
+
+        // DataOnlyMod has an empty, non-virtual version of this, hence the explicit implementation.
+        void IMod.RegisterDependencies(DependencyResolverBuilder depBuilder, ProtosDb protosDb, bool gameWasLoaded)
+        {
+            if (gameWasLoaded) OldSaveSupport.Register(protosDb);
         }
 
         public override void EarlyInit(DependencyResolver resolver)
