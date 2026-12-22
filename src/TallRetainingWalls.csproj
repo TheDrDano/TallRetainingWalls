@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>10.0</LangVersion>
+    <AssemblyName>TallRetainingWalls</AssemblyName>
+    <Version>1.0.1</Version>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <!-- Set COI_ROOT to the game's install folder. -->
+    <Managed>$(COI_ROOT)/Captain of Industry_Data/Managed</Managed>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Build-time only, lets this compile without the .NET 4.8 developer pack. -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="Mafi;Mafi.Core;Mafi.Base;Mafi.Unity;Mafi.UnityCore;UnityEngine.CoreModule;UnityEngine.PhysicsModule">
+      <HintPath>$(Managed)/%(Identity).dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

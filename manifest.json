@@ -1,0 +1,11 @@
+{
+  "id": "TallRetainingWalls",
+  "version": "1.0.1",
+  "display_name": "Tall Retaining Walls",
+  "description_short": "Retaining walls that hold 10, 15 and 20 units of height, in all five vanilla shapes.",
+  "authors": ["DrDano"],
+  "min_game_version": "0.8.8",
+  "primary_dlls": ["TallRetainingWalls.dll"],
+  "can_add_to_saved_game": true,
+  "can_remove_from_saved_game": true
+}
